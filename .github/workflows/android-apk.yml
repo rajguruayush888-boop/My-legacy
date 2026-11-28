@@ -1,4 +1,4 @@
-name: Build MY LEGACY APK
+name: MY LEGACY 
 
 on:
   workflow_dispatch:
